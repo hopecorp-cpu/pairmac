@@ -28,6 +28,10 @@ Free for 14 days. After that, enter a license key in the app, License. Available
 
 Windows is a Microsoft product and needs its own license. PairMac is not affiliated with Microsoft. Your Windows machine and its data stay on your Mac.
 
+## Hướng dẫn sử dụng
+
+Xem [HUONG-DAN.md](HUONG-DAN.md): cài app, tạo máy Windows, nhập mã bản quyền, kèm hình minh hoạ.
+
 ## License
 
 PairMac is proprietary software. You may not copy it for redistribution, resell it or bypass license checks. The bundled open source programs (QEMU and others) follow their own licenses. See `TERMS.txt` and `DIEU-KHOAN.txt`.
